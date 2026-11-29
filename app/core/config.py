@@ -9,6 +9,10 @@ class Settings(BaseSettings):
     #database
     DATABASE_URL: str
 
+    # add variable of Security key
+    SECURITY_JWT_KEY: str
+
+
     # load config from .env file
     model_config = SettingsConfigDict(
         env_file=".env",
