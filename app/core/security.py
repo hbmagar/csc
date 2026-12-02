@@ -23,7 +23,7 @@ def create_access_token(data: dict):
 
 def decode_access_token(token: str) -> dict:
     try:
-        payload = jwt.decode(token, SECURITY_JWT_KEY, algorithms=ALGORITHM)
+        payload = jwt.decode(token, SECURITY_JWT_KEY, algorithms=[ALGORITHM])
         return payload
     except jwt.ExpiredSignatureError:
         raise ApiException(
