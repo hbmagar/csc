@@ -12,6 +12,16 @@ class Settings(BaseSettings):
     # add variable of Security key
     SECURITY_JWT_KEY: str
 
+    # email variable smtp
+    MAIL_USER:str
+    MAIL_PASS: str
+    MAIL_HOST: str
+    MAIL_PORT: str
+    MAIL_FROM: str
+
+    DELIVERY_PERSON_EMAIL:str
+
+
 
     # load config from .env file
     model_config = SettingsConfigDict(
